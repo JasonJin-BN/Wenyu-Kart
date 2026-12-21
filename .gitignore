@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.kn5
+*.zip
+.venv/
+AC_Test/
+report.json
