@@ -1,0 +1,19 @@
+{
+  "name": "Wenyu Kart / 温榆河",
+  "description": "Wenyu Kart, Beijing. Single-player Hotlap: start on the left after the final bend. Timing begins at the gantry.",
+  "tags": [
+    "circuit",
+    "karting",
+    "China",
+    "Beijing"
+  ],
+  "geotags": [],
+  "country": "China",
+  "city": "Beijing",
+  "length": "1166",
+  "width": "7.5-9.4 m (model)",
+  "pitboxes": "8",
+  "run": "clockwise",
+  "version": "0.4.3",
+  "url": ""
+}
